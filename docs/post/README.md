@@ -77,7 +77,7 @@ Across the 143 county-springs, wetter falls go with slightly stronger blooms and
 - The fall-rain model and the winter-temperature model had almost the same error. Fall rain had the lower error in 5 of 10 springs; the average difference was small, and its 95% range (−0.018 to +0.043) included zero.
 - **Neither one predicted better than the county's usual level.** Assuming every county would have its average spring was slightly more accurate than either weather model.
 
-The Bayesian model (section 9) tells the same story from a different direction. It estimates that a fall that is unusually wet for a county (roughly the wettest one in six) raises the bluebonnet share by about 7%. But one county's share varies from spring to spring by about 36% for reasons the weather does not explain. An effect that small is hard to see under that much noise with ten springs.
+The Bayesian model (section 9) agrees, by a different method. It estimates that a fall that is unusually wet for a county (roughly the wettest one in six) raises the bluebonnet share by about 7%. But one county's share varies from spring to spring by about 36% for reasons the weather does not explain. An effect that small is hard to see under that much noise with ten springs.
 
 ![Per-spring differences between the competing models](figures/paired.png)
 
